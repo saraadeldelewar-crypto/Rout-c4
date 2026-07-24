@@ -24,8 +24,8 @@ public class TextProcess {
 //        System.out.println(upper);
 //        System.out.println(text.indexOf('a'));        // first occurrence 14
 //        System.out.println(text.lastIndexOf('a'));    // last occurrence 16
-        countWords("Kareem Taha Abd El-Fattah Mohammed");
-        reverseWords("Kareem Taha Abd El-Fattah Mohammed");
+        countWords(" sara adel");
+        reverseWords("sara adel");
     }
     // Method => count number of words in a text
     public static void countWords(String text)
